@@ -12,21 +12,45 @@
 
 
 
-Este repositório  organizo  meus estudos  de programaçao e github
+## *repositório  para organizar meus estudos  de python e praticar github:*
 
-## Conteúdo
 
- ## Algoritmos
-  Exercícios de lógica e algoritmos desenvolvidos durante meus estudos iniciais.
+# Conteúdo
 
-  ## Estrutura de dados 
-  Exercícios práticos sobre estruturas de dados fundamentais
+### Algoritmos
+Exercícios de lógica e algoritmos desenvolvidos durante meus estudos iniciais.
 
- ## Python 
-   Scripts exercicios em Python à medida que avanço nos estudos da linguagem.
 
- ## PostgreSQL
-   Estudos e práticas com banco de dados relacional.
+### Estrutura de dados 
+Exercícios práticos sobre estruturas de dados.
+
+- tuplas, listas, dicionarios,
+- pesquisa binaria e linear,
+- os Big O,
+- grafos,
+- hashmap,
+- linkdlist,
+- queue-fila-fifo
+- stack-pilha-lifo
+
+
+
+
+
+### Python 
+Scripts exercicios em Python à medida que avanço nos estudos da linguagem.
+
+- paginacao
+- testes
+- fundamendos de python
+- limite de requisicao
+- poo
+- condicionais, repeticoes
+
+
+### PostgreSQL
+estudos e práticas com banco de dados relacional.
+
 
 
 ## Objetivo
@@ -39,13 +63,13 @@ Este repositório  organizo  meus estudos  de programaçao e github
 
 ## Status
 
-Em desenvolvimento 
+*Em desenvolvimento* 
 
 
 
 ## Como Usar
  
- ### Clone o repositório:
+### Clone o repositório:
 
 git clone https://github.com/sthefanypereireira/Estudos-Backend.git
 cd Estudos-Backend
@@ -53,7 +77,7 @@ cd Estudos-Backend
 
 ## Navegue até a pasta desejada:
 
-cd estrutura_dados
-python nome_do_arquivo.py
+- cd estrutura_dados
+- python nome_do_arquivo.py
 
 
