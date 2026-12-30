@@ -1,0 +1,22 @@
+[project]
+name = "idempotencia"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "sthefanypereira",email = "sthefanypereira521@gmail.com"}
+]
+requires-python = ">=3.15"
+dependencies = [
+    "sqlalchemy (>=2.1.10,<3.0.0)",
+    "pydantic (>=2.14.4,<3.0.0)",
+    "fastapi (>=0.168.5,<0.169.0)",
+    "uvicorn (>=0.58.0,<0.59.0)",
+    "psycopg[binary] (>=3.3.11,<4.0.0)",
+    "python-env (>=1.0.0,<2.0.0)",
+    "python-dotenv (>=1.2.5,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
